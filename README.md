@@ -4,8 +4,8 @@
 
 ### Notes:
 
-- [First topic](./notes/theme1.md)
-- [Second topic](./notes/theme2.md)
+- [First](./notes/theme1.md)
+- [Second](./notes/theme2.md)
 
 ### Homework:
 
